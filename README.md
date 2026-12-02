@@ -6,7 +6,7 @@ Optimized game configs
 # IWR
 Paste below code into an elevated Administrator PowerShell window
 ```
-iwr 'https://github.com/FR33THYFR33THY/Configs/raw/refs/heads/main/Configs/IWR.ps1' -useb | iex
+iwr 'https://raw.githubusercontent.com/FR33THYFR33THY/Configs/refs/heads/main/IWR.ps1' -useb | iex
 ```
 
 # Donation 
